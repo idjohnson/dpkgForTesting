@@ -3,7 +3,7 @@ set -euo pipefail
 
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 PACKAGE_NAME="hello-fresh"
-VERSION="1.0"
+VERSION="1.1"
 ARCH="all"
 STAGING_DIR="${SCRIPT_DIR}/build/${PACKAGE_NAME}_${VERSION}_${ARCH}"
 OUTPUT_DEB="${SCRIPT_DIR}/${PACKAGE_NAME}_${VERSION}_${ARCH}.deb"
