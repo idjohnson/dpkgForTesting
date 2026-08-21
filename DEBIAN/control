@@ -1,0 +1,9 @@
+Package: hello-fresh
+Version: 1.0
+Section: utils
+Priority: optional
+Architecture: all
+Maintainer: User <user@example.com>
+Description: Basic Debian package that creates /tmp/hello.txt with version string
+ A basic Debian package named hello-fresh version 1.0 that installs
+ a file hello.txt in /tmp containing the version string "1.0".

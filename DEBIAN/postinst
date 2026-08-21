@@ -1,0 +1,12 @@
+#!/bin/sh
+set -e
+
+case "$1" in
+    configure)
+        echo "1.0" > /tmp/hello.txt
+        chmod 0644 /tmp/hello.txt
+        echo "Created /tmp/hello.txt with version 1.0"
+    ;;
+esac
+
+exit 0
